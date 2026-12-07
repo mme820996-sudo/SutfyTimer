@@ -1,0 +1,70 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Study Planner</title>
+    <link rel="stylesheet" href="study.css">
+</head>
+<body>
+
+    <main class="planner-container">
+
+        <header class="planner-header">
+            <h1>Study Planner</h1>
+            <p id="today"></p>
+        </header>
+
+        <section class="timer-section">
+            <h2>Study Timer</h2>
+
+            <h1 id="timerDisplay">60:00</h1>
+
+            <p>Currently studying: <span id="currentSubject">None</span></p>
+
+            <div class="progress-container">
+                <div id="progressFill"></div>
+            </div>
+
+            <p>Time remaining: <span id="remainingLabel">60:00</span></p>
+
+            <div class="timer-buttons">
+                <button id="startBtn">Start</button>
+                <button id="pauseBtn">Pause</button>
+                <button id="resetBtn">Reset</button>
+            </div>
+        </section>
+
+        <section class="subjects-section">
+            <h2>My Subjects</h2>
+
+            <div class="subject-summary">
+                <p>Spread time: <span id="sessionMinutes">0</span> minutes</p>
+                <p>Available time: <span id="sessionTotal">60</span> minutes</p>
+                <div id="spreadWarning"></div>
+            </div>
+
+            <div id="subjectRows"></div>
+
+            <button id="addSubjectBtn">Add Subject</button>
+        </section>
+
+        <section class="goals-section">
+            <h2>My Goals</h2>
+
+            <div class="goal-input">
+                <input type="text" id="goalInput" placeholder="Enter a new goal">
+                <button id="addGoalBtn">Add Goal</button>
+                <button id="saveGoalBtn">Save Goal</button>
+            </div>
+
+            <div id="goalsList"></div>
+        </section>
+
+    </main>
+
+    <script src="study.js"></script>
+
+</body>
+</html>
